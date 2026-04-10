@@ -1,0 +1,25 @@
+﻿<Window x:Class="GeneratorCode.CodeItems"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GeneratorCode"
+        mc:Ignorable="d"
+        Title="CodeItems" Height="450" Width="800" ResizeMode="CanMinimize" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <DataGrid x:Name="ItensDataGrid" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Height="390" Width="760" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Nome" Binding="{Binding Nome}" Width="*"/>
+                <DataGridTextColumn Header="Categoria" Binding="{Binding Cat}" Width="*"/>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="*"/>
+                <DataGridTextColumn Header="Level" Binding="{Binding Level}" Width="*"/>
+                <DataGridTextColumn Header="Durabilidade" Binding="{Binding Dura}" Width="*"/>
+                <DataGridTextColumn Header="Skill" Binding="{Binding Skill}" Width="*"/>
+                <DataGridTextColumn Header="Luck" Binding="{Binding Luck}" Width="*"/>
+                <DataGridTextColumn Header="Option" Binding="{Binding Opt}" Width="*"/>
+                <DataGridTextColumn Header="Excelente" Binding="{Binding Ex}" Width="*"/>
+                <DataGridTextColumn Header="Duração" Binding="{Binding Exp}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
